@@ -31,3 +31,7 @@ BB represents a 2-digit number, which is the year. In the case of Windows 95, it
 XXXXXXX represents a 7-digit number, of which its sum must be equal to a number divisible by 7. The first digit must be 0, so its 0XXXXXX.
 
 YYYYY represents a randomly generated 5-digit number. It can be anything and is not checked.
+
+
+***
+###### _As always, all credit is due to [Daniel Gurney](https://gurney.dev/posts/mod7/) for their amazing post on the mod7 algorithm._
